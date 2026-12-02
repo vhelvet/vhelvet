@@ -114,7 +114,7 @@ walkthrough available on request.</i>
 | | |
 | :-- | :-- |
 | 🔐 **API design and security** | Authentication flows, server-side permissions, rate limiting, secrets kept out of code |
-| 🧪 **Test automation** | API tests that pin down business rules, browser tests for user flows, CI on every push |
+| 🧪 **Test automation** | API tests that pin down business rules, browser tests for user flows, GitHub Actions CI |
 | 📈 **Applied ML in products** | Honest evaluation, then serving the model through an API and a UI that explains its output |
 
 <br>
