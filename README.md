@@ -17,16 +17,16 @@ engineering, full-stack development or QA automation.
 
 ## Featured work
 
-### [VeriFeed: Deepfake Detection for Facebook Videos](https://github.com/vhelvet/VeriFeed---Facebook-Deepfake-Detection)
+### [VeriFeed: Deepfake Detection for Facebook Videos](https://github.com/vhelvet/verifeed)
 Chrome extension + Flask API that detect face-swap deepfakes in the Facebook feed. The extension captures frames from
 videos as they appear while you scroll. The API crops faces and classifies the sequence with a ResNeXt-50 + bidirectional
 LSTM model, and the verdict comes back to the post with a plain-language explanation. The API uses API-key → JWT
 authentication, rate limiting and input validation. Team capstone; I worked on the extension's UI and content-script
-logic and on the website's companion [REST API](https://github.com/vhelvet/officialVeriFeedBackend).
+logic and on the website's companion [REST API](https://github.com/vhelvet/verifeed-web-api).
 
 `Python` `PyTorch` `OpenCV` `Flask` `JWT` `JavaScript` `Chrome Extension MV3` `Django REST Framework`
 
-### [Bean There API](https://github.com/vhelvet/Bean-There-backend)
+### [Bean There API](https://github.com/vhelvet/bean-there-api)
 Backend for a café discovery app in Dasmariñas, Cavite. It handles accounts with Philippine phone validation and
 password reset, café search with an “open at 9 PM” filter that handles cafés closing at midnight, star reviews that keep
 each café's average rating up to date, and favorites. Reviews can only be changed by their author, and cafés only by staff.
