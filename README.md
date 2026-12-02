@@ -6,8 +6,9 @@
 <br>
 
 I'm a software developer in the Philippines with a background in Computer Science. I build web applications end to end:
-REST APIs in Django, Flask and Express, Vue front ends and browser extensions that use them, and the data and machine-learning pieces in
-between. My capstone project, **VeriFeed**, checks Facebook videos for deepfakes from inside the feed.
+REST APIs in Django, FastAPI, Flask and Express, Vue front ends and browser extensions that use them, and the data and machine-learning pieces in
+between. Recent work includes **aiPHeed**, a food-insecurity forecasting system for CALABARZON, and **VeriFeed**, which checks
+Facebook videos for deepfakes from inside the feed.
 
 I like work where correctness can be checked: clear API contracts, permissions enforced on the server, tests that
 cover the rules, and READMEs that let someone else run the project. I'm looking for an entry-level role in software
@@ -16,6 +17,16 @@ engineering, full-stack development or QA automation.
 <br>
 
 ## Featured work
+
+### [aiPHeed: Food-Insecurity Risk Forecasting](https://github.com/gwenndestura/aiPHeed)
+Forecasts, one to four quarters ahead, the chance that household food insecurity will be high in each of the five
+CALABARZON provinces, and explains why. A LightGBM model with SHAP explanations is served by a FastAPI backend to a
+React + TypeScript map dashboard with province and municipal detail, charts, news evidence and PDF reports. In
+chronological back-tests it was right about 80% of the time one to three quarters ahead, against 62.5% for reusing
+the latest survey. Team project; I'm the main contributor (most of the commits), working mainly on the forecasting
+model, its evaluation and the backend API.
+
+`Python` `LightGBM` `SHAP` `scikit-learn` `pandas` `FastAPI` `SQLAlchemy` `React` `TypeScript` `Leaflet`
 
 ### [VeriFeed: Deepfake Detection for Facebook Videos](https://github.com/vhelvet/verifeed)
 Chrome extension, Flask detection API, Vue website and Django REST API, all in one repository, for spotting
@@ -36,7 +47,7 @@ Covered by 14 automated API tests.
 
 `Vue 3` `Vite` `Pinia` `Tailwind CSS` `Python` `Django REST Framework` `MySQL`
 
-### Mobilizer *(private, walkthrough available on request)*
+### Mobilizer *(private repository; walkthrough available on request)*
 Full-stack records system for a church network: members and discipleship progress, training batches and attendance,
 event registrations, tuition payments and monthly reports. Every write goes through server-side validation and
 permission checks inside a single SQLite transaction, and other open sessions update live over server-sent events.
@@ -50,9 +61,9 @@ pair programmer and covered by 34 API tests plus Playwright browser tests.
 ## Tools I work with
 
 - **Languages** — Python · JavaScript · SQL · HTML/CSS
-- **Backend** — Django · Django REST Framework · Flask · Node.js / Express · JWT & token auth
-- **Frontend** — Vue 3 · Vite · Pinia · Tailwind CSS · JavaScript (DOM, Chrome Extension MV3) · React
-- **Data & ML** — PyTorch · torchvision · OpenCV · face_recognition
+- **Backend** — Django · Django REST Framework · FastAPI · Flask · Node.js / Express · SQLAlchemy · JWT & token auth
+- **Frontend** — Vue 3 · React · TypeScript · Vite · Pinia · Tailwind CSS · Chrome Extension MV3
+- **Data & ML** — LightGBM · SHAP · scikit-learn · pandas · PyTorch · OpenCV
 - **Databases** — MySQL · SQLite
 - **Testing & tooling** — Django/DRF test client · Node test runner · Playwright · Git · GitHub Actions
 
@@ -62,7 +73,7 @@ pair programmer and covered by 34 API tests plus Playwright browser tests.
 
 - **API design and security:** authentication flows, server-side permission rules, rate limiting, keeping secrets out of code
 - **Test automation:** API tests that pin down business rules, browser tests for user flows, CI on every push
-- **Applied ML in products:** wrapping a trained model in an API and in a UI that explains its output
+- **Applied ML in products:** honest model evaluation, then serving the model through an API and a UI that explains its output
 
 <br>
 
