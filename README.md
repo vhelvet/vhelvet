@@ -48,8 +48,8 @@ Covered by 14 automated API tests.
 `Vue 3` `Vite` `Pinia` `Tailwind CSS` `Python` `Django REST Framework` `MySQL`
 
 ### [Automata Theory Simulator](https://github.com/carloooseee/automata-theory)
-Interactive Vue web app for an automata theory course that simulates DFAs, PDAs and context-free grammars on input
-strings and draws each machine as it runs. Class project with four teammates. I built the DFA simulator's run controls:
+Interactive Vue web app that simulates DFAs, PDAs and context-free grammars on input
+strings and draws each machine as it runs. Team project with three teammates. I built the DFA simulator's run controls:
 next-step, step and auto-play modes, empty-string input, and a live display of the computation state.
 
 `Vue 3` `Vite` `JavaScript`
