@@ -32,7 +32,7 @@ logic and on the website's [REST API](https://github.com/vhelvet/verifeed/tree/m
 Full-stack café discovery app for Dasmariñas, Cavite: a Vue 3 web app on a Django REST API. The API handles accounts with Philippine phone validation and
 password reset, café search with an “open at 9 PM” filter that handles cafés closing at midnight, star reviews that keep
 each café's average rating up to date, and favorites. Reviews can only be changed by their author, and cafés only by staff.
-Covered by API tests running in GitHub Actions.
+Covered by 14 automated API tests.
 
 `Vue 3` `Vite` `Pinia` `Tailwind CSS` `Python` `Django REST Framework` `MySQL`
 
