@@ -6,7 +6,7 @@
 <br>
 
 I'm a software developer in the Philippines with a background in Computer Science. I build web applications end to end:
-REST APIs in Django, Flask and Express, the browser code that uses them, and the data and machine-learning pieces in
+REST APIs in Django, Flask and Express, Vue front ends and browser extensions that use them, and the data and machine-learning pieces in
 between. My capstone project, **VeriFeed**, checks Facebook videos for deepfakes from inside the feed.
 
 I like work where correctness can be checked: clear API contracts, permissions enforced on the server, tests that
@@ -18,21 +18,23 @@ engineering, full-stack development or QA automation.
 ## Featured work
 
 ### [VeriFeed: Deepfake Detection for Facebook Videos](https://github.com/vhelvet/verifeed)
-Chrome extension + Flask API that detect face-swap deepfakes in the Facebook feed. The extension captures frames from
+Chrome extension, Flask detection API, Vue website and Django REST API, all in one repository, for spotting
+face-swap deepfakes in the Facebook feed. The extension captures frames from
 videos as they appear while you scroll. The API crops faces and classifies the sequence with a ResNeXt-50 + bidirectional
 LSTM model, and the verdict comes back to the post with a plain-language explanation. The API uses API-key → JWT
 authentication, rate limiting and input validation. Team capstone; I worked on the extension's UI and content-script
-logic and on the website's companion [REST API](https://github.com/vhelvet/verifeed/tree/main/backend/web-api).
+logic and on the website's [REST API](https://github.com/vhelvet/verifeed/tree/main/backend/web-api).
+[Demo video](https://github.com/vhelvet/verifeed/blob/main/frontend/public/VeriFeed%20Demo.mp4)
 
-`Python` `PyTorch` `OpenCV` `Flask` `JWT` `JavaScript` `Chrome Extension MV3` `Django REST Framework`
+`Python` `PyTorch` `OpenCV` `Flask` `JWT` `JavaScript` `Chrome Extension MV3` `Vue 3` `Django REST Framework`
 
 ### [Bean There](https://github.com/vhelvet/bean-there)
-Backend for a café discovery app in Dasmariñas, Cavite. It handles accounts with Philippine phone validation and
+Full-stack café discovery app for Dasmariñas, Cavite: a Vue 3 web app on a Django REST API. The API handles accounts with Philippine phone validation and
 password reset, café search with an “open at 9 PM” filter that handles cafés closing at midnight, star reviews that keep
 each café's average rating up to date, and favorites. Reviews can only be changed by their author, and cafés only by staff.
 Covered by API tests running in GitHub Actions.
 
-`Python` `Django` `Django REST Framework` `django-filter` `MySQL` `GitHub Actions`
+`Vue 3` `Vite` `Pinia` `Tailwind CSS` `Python` `Django REST Framework` `MySQL`
 
 ### Mobilizer *(private, walkthrough available on request)*
 Full-stack records system for a church network: members and discipleship progress, training batches and attendance,
@@ -49,7 +51,7 @@ pair programmer and covered by 34 API tests plus Playwright browser tests.
 
 - **Languages** — Python · JavaScript · SQL · HTML/CSS
 - **Backend** — Django · Django REST Framework · Flask · Node.js / Express · JWT & token auth
-- **Frontend** — JavaScript (DOM, Chrome Extension MV3) · React
+- **Frontend** — Vue 3 · Vite · Pinia · Tailwind CSS · JavaScript (DOM, Chrome Extension MV3) · React
 - **Data & ML** — PyTorch · torchvision · OpenCV · face_recognition
 - **Databases** — MySQL · SQLite
 - **Testing & tooling** — Django/DRF test client · Node test runner · Playwright · Git · GitHub Actions
