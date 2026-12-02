@@ -17,15 +17,15 @@ I'm looking for an entry-level role in **software engineering, full-stack develo
 
 ## ✦ Featured work
 
-<a href="https://github.com/gwenndestura/aiPHeed"><img src="assets/projects/aipheed.png" alt="aiPHeed — food-insecurity risk forecasting dashboard" width="100%"></a>
+<a href="https://github.com/vhelvet/aiPHeed"><img src="assets/projects/aipheed.png" alt="aiPHeed — food-insecurity risk forecasting dashboard" width="100%"></a>
 
 **aiPHeed** forecasts the chance that household food insecurity will be high in each CALABARZON province, one and two
-quarters ahead, and explains what drives each forecast. The production model, a LightGBM forecaster with SHAP
+quarters ahead, and explains what drives each forecast. The production model, FINAL (RATE + MIND) LightGBM with SHAP
 explanations, is served by FastAPI to a React + TypeScript map dashboard. In walk-forward tests on 72 provincial
 forecasts per lead it was **86.1% accurate one quarter ahead and 84.7% two quarters ahead**, against 62.5% for reusing
-the latest survey. **My role:** main contributor, focused on the forecasting model, its evaluation and the backend API.
+the latest survey. **My role:** thesis team project with Princess Gwenn Destura and Christina Esico; I'm the main contributor, focused on the forecasting model, its evaluation and the backend API.
 
-<a href="https://github.com/gwenndestura/aiPHeed"><img src="https://img.shields.io/badge/View_repository-1F2937?style=flat-square&logo=github" alt="Repository"></a>
+<a href="https://github.com/vhelvet/aiPHeed"><img src="https://img.shields.io/badge/View_repository-1F2937?style=flat-square&logo=github" alt="Repository"></a>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square" alt="LightGBM">
 <img src="https://img.shields.io/badge/SHAP-FF4B4B?style=flat-square" alt="SHAP">
