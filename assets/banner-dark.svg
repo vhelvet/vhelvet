@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Angel Melindo — Software Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Angel Vhea Melindo — Software Developer">
   <rect width="1200" height="300" fill="#0D1117"/>
   <g stroke="#1B222C" stroke-width="1">
     <line x1="880" y1="0" x2="880" y2="300"/><line x1="920" y1="0" x2="920" y2="300"/><line x1="960" y1="0" x2="960" y2="300"/><line x1="1000" y1="0" x2="1000" y2="300"/><line x1="1040" y1="0" x2="1040" y2="300"/><line x1="1080" y1="0" x2="1080" y2="300"/><line x1="1120" y1="0" x2="1120" y2="300"/><line x1="1160" y1="0" x2="1160" y2="300"/>
@@ -11,7 +11,7 @@
     <circle cx="1120" cy="220" r="4" fill="#2DD4BF"/>
   </g>
   <rect x="80" y="92" width="36" height="3" fill="#2DD4BF"/>
-  <text x="80" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="600" fill="#F0F6FC" letter-spacing="-1">Angel Melindo</text>
+  <text x="80" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="600" fill="#F0F6FC" letter-spacing="-1">Angel Vhea Melindo</text>
   <text x="80" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#9198A1">Software Developer · Full-Stack Web · Applied Machine Learning</text>
   <text x="80" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#9198A1" opacity=".85">Python · JavaScript · Django · Flask · Node.js · PyTorch</text>
 </svg>

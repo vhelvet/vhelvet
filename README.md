@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Angel Melindo — Software Developer · Full-Stack Web · Applied Machine Learning" src="assets/banner-light.svg" width="100%">
+  <img alt="Angel Vhea Melindo — Software Developer · Full-Stack Web · Applied Machine Learning" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <br>
