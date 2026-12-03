@@ -70,12 +70,12 @@ favorites, and author-only editing. Covered by 14 automated API tests.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/carloooseee/automata-theory"><img src="assets/projects/automata.png" alt="Automata Theory Simulator" width="100%"></a>
+<a href="https://github.com/vhelvet/NieR-Automata"><img src="assets/projects/automata.png" alt="Automata Theory Simulator" width="100%"></a>
 <br>
-<b>Automata Theory Simulator</b>: simulates DFAs, PDAs and context-free grammars and animates every transition.
+<b>NieR: Automata</b> (automata theory simulator): simulates DFAs, PDAs and context-free grammars and animates every transition.
 I built the DFA simulator's step, next and auto-play modes, empty-string input and live computation state.
 <br><br>
-<a href="https://github.com/carloooseee/automata-theory"><img src="https://img.shields.io/badge/View_repository-1F2937?style=flat-square&logo=github" alt="Repository"></a>
+<a href="https://github.com/vhelvet/NieR-Automata"><img src="https://img.shields.io/badge/View_repository-1F2937?style=flat-square&logo=github" alt="Repository"></a>
 <img src="https://img.shields.io/badge/Vue-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue">
 </td>
 <td width="50%" valign="top">
